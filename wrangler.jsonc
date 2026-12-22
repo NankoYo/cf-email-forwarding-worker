@@ -8,16 +8,22 @@
 	"main": "src/index.ts",
 	"compatibility_date": "2025-03-27",
 	"observability": {
-		"enabled": true
+		"enabled": true,
 	},
 	"vars": {
 		"APP_API_URL": "https://eapi.nakeu.cn/api/v1/email-catcher",
-		"ENABLE_ATTACHMENTS": "1"
+		"ENABLE_ATTACHMENTS": "1",
+		"SEND_API_KEY": "your_send_api_key_here"
 	},
 	"r2_buckets": [
 		{
 			"binding": "R2_BUCKET",
 			"bucket_name": "penx-8ea61716-48e2-4629-b916-303b8c1e82ad"
+		}
+	],
+	"send_email": [
+		{
+			"name": "SEND_EMAIL"
 		}
 	]
 	/**
